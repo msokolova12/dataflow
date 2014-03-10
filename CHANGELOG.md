@@ -1,7 +1,9 @@
 # Changelog
 
+## v0.2.0 - 2014-03-10
+* sources/ package: HttpSource with retry, EventsSource
+* events: EventBus + pipeline lifecycle hooks
+  (on_pipeline_finish)
+
 ## v0.1.0 - 2013-06-01
-* Pipeline: topological run, stats, error reporting
-* nodes: CsvSource, CsvSink, JsonSink, Filter, Map,
-  HttpSource (paged)
-* retry decorator with backoff
+* Pipeline, nodes, retry
