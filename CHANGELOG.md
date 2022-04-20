@@ -1,10 +1,13 @@
 # Changelog
 
+## v2.0.0 - 2022-04-20
+* plugin API: entry-point based node registry
+  (dataflow.plugins group)
+* pipeline YAML: from/to/plugin/options
+* min Python 3.9
+
 ## v1.0.0 - 2017-05-10
-* stable API: Pipeline.add/run/dag/stats, node contract
-  (process(rows_in) -> rows)
-* Python 3 only (2.7 support dropped)
-* connectors moved to dataflow-connectors
+* stable API, Python 3 only
 
 ## v0.2.0 - 2014-03-10
 * HttpSource, EventsSource, EventBus
